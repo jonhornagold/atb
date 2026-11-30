@@ -137,13 +137,14 @@ p { margin: 0 0 1em; }
     #fff;
 }
 .hero-logo {
-  width: min(760px, 92%);
+  width: min(440px, 72%);
   margin: 0 auto clamp(28px, 4vw, 44px);
   animation: rise .9s ease-out both;
 }
 .hero-tagline {
-  font-family: var(--font-head); font-weight: 600; color: var(--navy);
-  font-size: clamp(1.5rem, 3.2vw, 2.25rem); line-height: 1.25; margin: 0 auto .7rem; max-width: 40rem;
+  font-family: var(--font-head); font-weight: 700; color: var(--navy);
+  font-size: clamp(2rem, 4.6vw, 3.1rem); line-height: 1.15; margin: 0 auto 1rem; max-width: 60rem;
+  text-wrap: balance;
 }
 .hero-tagline span { color: var(--sky); }
 .hero-home .lead { margin: 0 auto 2rem; }
